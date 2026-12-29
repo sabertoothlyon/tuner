@@ -1,3 +1,4 @@
+![Ukulele & Guitar Tuner](https://raw.githubusercontent.com/sabertoothlyon/portfolio/master/images/tuner.svg)
 # Tuner
 
 A lightweight ukulele and guitar tuner that listens through your phone microphone. Single HTML file, zero libraries.
